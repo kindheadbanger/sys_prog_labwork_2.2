@@ -12,4 +12,8 @@ def symlinks(path: str):
                     print(f"broken link: {full_path} to {target}")
     return(broken_links)
 
-symlinks("C:/Users/viper/Desktop")
+print("Enter path: ")
+a = input()
+symlinks(a)
+
+# "C:/Users/viper/Desktop"
